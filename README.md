@@ -26,7 +26,7 @@ Collection of awesome open-source apps made with [Phoenix Framework](http://phoe
 * [Tune](https://github.com/fully-forged/tune) ⚠️ Archived - Spotify client and browser
 * [Sprint Poker](https://github.com/elpassion/sprint-poker) ⭐ 179 | 🐛 0 | 🌐 Elixir | 📅 2017-08-22 - Online estimation tool for Agile teams.
 * [ExMoney](https://github.com/gaynetdinov/ex_money) ⚠️ Archived - A personal finance app
-* [mindwendel](https://github.com/mindwendel/mindwendel) ⭐ 144 | 🐛 45 | 🌐 Elixir | 📅 2026-11-27 - Brainstorm and upvote ideas and thoughts within your team.
+* [mindwendel](https://github.com/mindwendel/mindwendel) ⭐ 145 | 🐛 45 | 🌐 Elixir | 📅 2026-11-27 - Brainstorm and upvote ideas and thoughts within your team.
 * [Elixirs](https://github.com/rizafahmi/elixirjobs) ⚠️ Archived - Job portal for Alchemist.
 * [Startup Job](https://github.com/tsurupin/job_search) ⭐ 103 | 🐛 1 | 🌐 Elixir | 📅 2017-05-22 - An app to search startup jobs scraped from websites
 * [EphemeralShare](https://github.com/zabirauf/ephemeral_share) ⭐ 81 | 🐛 17 | 🌐 JavaScript | 📅 2023-01-26 - A file sharing web app using RTC, React and Phoenix
@@ -43,4 +43,4 @@ Collection of awesome open-source apps made with [Phoenix Framework](http://phoe
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
