@@ -98,7 +98,7 @@
             "id": 16328245,
             "language": "Elixir",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T21:28:25Z",
+            "last_commit": "2026-12-02T09:52:37Z",
             "open_issues": 7,
             "owner": "hexpm",
             "repo": "hexpm",
@@ -812,7 +812,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:12:42.575Z",
+    "last_updated": "2026-12-02T11:19:58.959Z",
     "original_repository_info": {
       "archived": false,
       "description": ":fire: Collection of awesome open-source apps made with Phoenix Framework",
